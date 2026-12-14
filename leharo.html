@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leháro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANIMATED WAVES: three sand-coloured layers behind everything (styled in css/style.css, section "waves") -->
+  <div class="waves">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+
+  <!-- EFFECTS: coffee splashes, beans, steam and bubbles. Filled in by js/background.js -->
+  <div class="effects" id="effects"></div>
+
+  <!-- HEADER: logo (links home) + language picker -->
+  <div class="header">
+    <a href="cafes.html"><img src="images/logo.png" alt="Trnava Cafés"></a>
+    <select id="language"><option value="en">EN</option><option value="sk">SK</option></select>
+  </div>
+
+  <main>
+    <!-- TOP: big photo on the left, café info on the right -->
+    <section class="cafe">
+      <img class="cafe-photo" src="images/leharo.png" alt="Leháro">
+      <div class="cafe-info">
+        <h1>Leháro</h1>
+        <div class="meta">Františkánska 18 ★ 4.6 · <span data-sk="Otvorené do">Open until</span> 21:00</div>
+        <a class="btn" href="https://maps.google.com/?q=Leháro Trnava" target="_blank" data-sk="Zobraziť trasu">Get directions</a>
+        <div class="pill"><span data-sk="Kapacita:">Capacity:</span> 9 / 32 <span data-sk="ľudí">people</span></div>
+        <div class="pill"><span data-sk="Vyskúšajte:">Get this:</span> Honey Oat Cappuccino</div>
+        <div class="pill"><span data-sk="Dnešná ponuka:">Today's deal:</span> Flat White + Cheesecake</div>
+      </div>
+    </section>
+
+    <!-- TABS: buttons (data-tab = id of the panel they show) -->
+    <div class="tabs">
+      <button class="active" data-tab="about" data-sk="O kaviarni">About</button>
+      <button data-tab="photos" data-sk="Fotky">Photos</button>
+      <button data-tab="reviews" data-sk="Recenzie">Reviews</button>
+      <button data-tab="menu" data-sk="Menu a ceny">Menu &amp; prices</button>
+      <button data-tab="hours" data-sk="Otváracie hodiny">Opening hours</button>
+      <button data-tab="events" data-sk="Podujatia">Events</button>
+    </div>
+
+    <!-- PANELS: only the one with class "active" is visible -->
+    <div class="panel active" id="about"><p data-sk="Leháro pôsobí ako vstup do babkinej obývačky, v tom najlepšom zmysle. Horčicové pohovky, oranžové kreslá a sušené kvety stoja pri tmavozelenej stene, všade okolo sú rastliny a teplé svetelné reťaze. Ostaňte na kávu a cheesecake.">Leháro feels like stepping into grandma's living room, in the best way. Mustard sofas, orange armchairs and dried flowers sit against a deep green wall, with plants and warm string lights all around. Stay for coffee and cheesecake.</p></div>
+    <div class="panel" id="photos">
+      <div class="photos">
+        <img src="images/gallery/leharofullsize.jpg" alt="Leháro interior">
+        <img src="images/gallery/leharoaesthetic.jpg" alt="Yellow armchair and plants">
+        <img src="images/gallery/leharocouch.jpg" alt="Armchairs and table">
+        <img src="images/gallery/leharolatte.jpg" alt="Latte by the window">
+        <img src="images/gallery/leharolatte2.jpg" alt="Latte on the table">
+      </div>
+    </div>
+    <div class="panel" id="reviews">
+      <div class="reviews"><b data-sk="Recenzie hostí">Guest reviews</b> ★ 4.6
+        <div class="review-list">
+          <div><b data-sk="Útulný kútik">A cozy corner</b><br>"<span data-sk="Teplé svetlá a mäkké kreslá pôsobia ako obývačka.">The warm lights and soft chairs feel like a living room.</span>"</div>
+          <div><b data-sk="Popoludňajšia zastávka">Afternoon stop</b><br>"<span data-sk="Pokojné miesto na čítanie pri káve.">A relaxed place to read with coffee.</span>"</div>
+        </div>
+      </div>
+    </div>
+    <div class="panel" id="menu">
+      <div class="menu">
+        <h3 data-sk="Káva">Coffee</h3>
+        <ul class="menu-list">
+          <li><span>Espresso</span><span class="dots"></span><span class="price">€2.20</span></li>
+          <li><span>Flat white</span><span class="dots"></span><span class="price">€3.60</span></li>
+          <li><span>Honey Oat Cappuccino</span><span class="dots"></span><span class="price">€4.00</span></li>
+        </ul>
+        <h3 data-sk="Špeciality">Specials</h3>
+        <ul class="menu-list">
+          <li><span data-sk="Varené víno">Mulled wine</span><span class="dots"></span><span class="price">€4.20</span></li>
+        </ul>
+        <h3 data-sk="Jedlo a sladkosti">Food and sweets</h3>
+        <ul class="menu-list">
+          <li><span>Cheesecake</span><span class="dots"></span><span class="price">€4.50</span></li>
+          <li><span data-sk="Zapekaná bageta s nátierkou">Baked baguette with spread</span><span class="dots"></span><span class="price">€5.50</span></li>
+          <li><span data-sk="Bageta s hummusom">Hummus baguette</span><span class="dots"></span><span class="price">€5.90</span></li>
+        </ul>
+        <p class="muted" data-sk="Ceny sa môžu zmeniť. Aktuálne menu vám povie kaviareň.">Prices may change. Ask the café for the current menu.</p>
+      </div>
+    </div>
+    <div class="panel" id="hours">
+      <table class="hours">
+        <tr data-day="1"><td data-sk="Pondelok">Monday</td><td>08:00 – 21:00</td></tr>
+        <tr data-day="2"><td data-sk="Utorok">Tuesday</td><td>08:00 – 21:00</td></tr>
+        <tr data-day="3"><td data-sk="Streda">Wednesday</td><td>08:00 – 21:00</td></tr>
+        <tr data-day="4"><td data-sk="Štvrtok">Thursday</td><td>08:00 – 21:00</td></tr>
+        <tr data-day="5"><td data-sk="Piatok">Friday</td><td>08:00 – 21:00</td></tr>
+        <tr data-day="6"><td data-sk="Sobota">Saturday</td><td>09:00 – 21:00</td></tr>
+        <tr data-day="0"><td data-sk="Nedeľa">Sunday</td><td>09:00 – 21:00</td></tr>
+      </table>
+    </div>
+    <div class="panel" id="events">
+      <div class="soon">
+        <img src="images/mascot.png" alt="">
+        <h3 data-sk="Čoskoro">Coming soon</h3>
+        <p data-sk="Podujatia v tejto kaviarni sa zobrazia tu.">Events at this café will show up here.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER: icons are buttons here; the data-… attributes feed the pop-up -->
+  <div class="footer" data-cafe="Leháro" data-handle="@leharo.trnava">
+    <div class="footer-links"><img src="images/mascot.png" alt="Mascot"> <a href="about.html" data-sk="O nás">About</a> <a href="contact.html" data-sk="Kontakt">Contact</a> <a href="faq.html" data-sk="Časté otázky">FAQ</a></div>
+    <div class="socials">
+      <button data-platform="Instagram" data-icon="images/instagram.png" data-link="https://instagram.com" data-text="Photos, stories and events from the café." data-text-sk="Fotky, príbehy a udalosti z kaviarne." data-on-sk="na Instagrame"><img src="images/instagram.png" alt="Instagram"></button>
+      <button data-platform="TikTok" data-icon="images/tiktok.png" data-link="https://tiktok.com" data-text="Short videos and behind-the-scenes moments." data-text-sk="Krátke videá a pohľad do zákulisia." data-on-sk="na TikToku"><img src="images/tiktok.png" alt="TikTok"></button>
+      <button data-platform="Facebook" data-icon="images/facebook.png" data-link="https://facebook.com" data-text="Opening hours, events and news." data-text-sk="Otváracie hodiny, udalosti a novinky." data-on-sk="na Facebooku"><img src="images/facebook.png" alt="Facebook"></button>
+    </div>
+  </div>
+
+  <!-- SOCIAL POP-UP: hidden until an icon is clicked (script.js fills it in) -->
+  <div class="modal-bg" id="modal">
+    <div class="modal">
+      <div class="modal-top">
+        <img id="modal-icon" src="" alt="">
+        <h3><span id="modal-name"></span><small id="modal-platform"></small></h3>
+        <button id="modal-close">✕</button>
+      </div>
+      <div class="profile"><span data-sk="Profil">Profile</span><b id="modal-handle"></b></div>
+      <p class="muted" id="modal-text"></p>
+      <div class="modal-buttons">
+        <a class="btn" id="modal-open" href="#" target="_blank"></a>
+        <button class="btn light" id="modal-copy">Copy link</button>
+      </div>
+      <p class="muted" data-sk="Otvorí sa na novej karte.">Opens in a new tab.</p>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX: big photo pop-up (hidden until a gallery photo is clicked) -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">‹</button>
+    <img id="lightbox-img" src="" alt="">
+    <button class="lb-btn lb-next" id="lb-next" aria-label="Next">›</button>
+    <button class="lb-btn lb-close" id="lb-close" aria-label="Close">✕</button>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome – Trnava Cafés</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANIMATED WAVES + EFFECTS (same as the other pages) -->
+  <div class="waves">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+  <div class="effects" id="effects"></div>
+
+  <!-- LANGUAGE PICKER: top-right corner -->
+  <div class="lang-corner">
+    <select id="language"><option value="en">EN</option><option value="sk">SK</option></select>
+  </div>
+
+  <!-- EVERYTHING ELSE: logo, welcome, steps, button -->
+  <main class="landing">
+    <img class="landing-logo" src="images/logo-full.png" alt="Discover Trnava Cafés – local coffee spots">
+
+    <h1 data-sk="Vitajte">Welcome</h1>
+    <p class="landing-sub" data-sk="Takto začnete">Here's how to get started</p>
+
+    <!-- THE 3 STEPS -->
+    <ol class="steps">
+      <li>
+        <span class="step-number">1</span>
+        <h3 data-sk="Prezrite si kaviarne">Browse the cafés</h3>
+        <p data-sk="Prejdite si kaviarne a vyberte si tú, ktorá vás zaujme.">Scroll through the cafés and pick one that looks good.</p>
+      </li>
+      <li>
+        <span class="step-number">2</span>
+        <h3 data-sk="Použite filtre">Use the filters</h3>
+        <p data-sk="Nájdite kaviarne otvorené dlho, s vysokým hodnotením alebo pokojné.">Find cafés open late, top rated or quiet right now.</p>
+      </li>
+      <li>
+        <span class="step-number">3</span>
+        <h3 data-sk="Otvorte kaviareň">Open a café</h3>
+        <p data-sk="Pozrite si fotky, recenzie a hodiny, potom si zobrazte trasu.">See photos, reviews and hours, then get directions.</p>
+      </li>
+    </ol>
+
+    <!-- BUTTON: goes to the café list -->
+    <a class="btn btn-big" href="cafes.html" data-sk="Objaviť kaviarne">Explore cafés</a>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>

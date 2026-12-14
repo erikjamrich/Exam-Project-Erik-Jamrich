@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-sk="Časté otázky">FAQ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANIMATED WAVES: three sand-coloured layers behind everything (styled in css/style.css, section "waves") -->
+  <div class="waves">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+
+  <!-- EFFECTS: coffee splashes, beans, steam and bubbles. Filled in by js/background.js -->
+  <div class="effects" id="effects"></div>
+
+  <!-- HEADER: logo (links home) + language picker -->
+  <div class="header">
+    <a href="cafes.html"><img src="images/logo.png" alt="Trnava Cafés"></a>
+    <select id="language"><option value="en">EN</option><option value="sk">SK</option></select>
+  </div>
+
+  <main>
+
+    <section class="page">
+      <div><h1 data-sk="Časté otázky">FAQ</h1><p class="muted" data-sk="Rýchle odpovede o používaní tohto sprievodcu kaviarňami.">Quick answers about using this café guide.</p></div>
+      <div class="faq">
+        <h3 data-sk="Ako nájdem kaviareň?">How do I find a café?</h3><p data-sk="Začnite na domovskej stránke. Použite vyhľadávanie alebo filtre a potom klepnite na kaviareň pre podrobnosti.">Start on the home page. Use search or filters to narrow the list, then tap a café to see details.</p>
+        <h3 data-sk="Kde si pozriem otváracie hodiny?">Where can I check opening hours?</h3><p data-sk="Každý profil kaviarne zobrazuje dnešný čas zatvorenia. Pred návštevou v sviatok si to overte v kaviarni.">Each café profile shows today's closing time. Check with the café before visiting on a holiday.</p>
+        <h3 data-sk="Ako sa tam dostanem?">How do I get directions?</h3><p data-sk="Otvorte profil kaviarne a klepnite na Zobraziť trasu.">Open a café profile and tap Get directions.</p>
+        <h3 data-sk="Môžem navrhnúť kaviareň alebo úpravu?">Can I suggest a café or an update?</h3><p data-sk="Áno. Použite stránku Kontakt a uveďte názov kaviarne a čo chcete pridať alebo zmeniť.">Yes. Use the Contact page and include the café's name and what you'd like us to add or change.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: mascot, page links, social icons -->
+  <div class="footer">
+    <div class="footer-links"><img src="images/mascot.png" alt="Mascot"> <a href="about.html" data-sk="O nás">About</a> <a href="contact.html" data-sk="Kontakt">Contact</a> <a href="faq.html" data-sk="Časté otázky">FAQ</a></div>
+    <div class="socials">
+      <a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+      <a href="https://tiktok.com"><img src="images/tiktok.png" alt="TikTok"></a>
+      <a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>

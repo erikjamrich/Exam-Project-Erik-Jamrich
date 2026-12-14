@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-sk="Kontakt">Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANIMATED WAVES: three sand-coloured layers behind everything (styled in css/style.css, section "waves") -->
+  <div class="waves">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+
+  <!-- EFFECTS: coffee splashes, beans, steam and bubbles. Filled in by js/background.js -->
+  <div class="effects" id="effects"></div>
+
+  <!-- HEADER: logo (links home) + language picker -->
+  <div class="header">
+    <a href="cafes.html"><img src="images/logo.png" alt="Trnava Cafés"></a>
+    <select id="language"><option value="en">EN</option><option value="sk">SK</option></select>
+  </div>
+
+  <main>
+
+    <section class="page">
+      <div><h1 data-sk="Kontakt">Contact</h1><p class="muted" data-sk="Poznáte kaviareň, ktorú odporúčate, alebo ste našli niečo na aktualizáciu? Napíšte nám.">Have a café to recommend or spotted something we should update? Send us a note.</p></div>
+      <div class="box">
+        <!-- Demo form: it does not send anything yet -->
+        <form onsubmit="event.preventDefault(); this.innerHTML='<p>'+(localStorage.getItem('lang')==='sk'?'Ďakujeme! Vaša správa bola odoslaná.':'Thanks! Your message was sent.')+'</p>'">
+          <label><span data-sk="Meno">Name</span> <input placeholder="Your name" data-sk-placeholder="Vaše meno"></label>
+          <label><span data-sk="E-mail">Email</span> <input type="email" placeholder="Your email address" data-sk-placeholder="Vaša e-mailová adresa"></label>
+          <label class="full"><span data-sk="Správa">Message</span> <textarea rows="5" placeholder="Tell us what's on your mind" data-sk-placeholder="Napíšte nám, čo máte na srdci"></textarea></label>
+          <div class="full"><button class="btn" type="submit" data-sk="Odoslať správu">Send message</button></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: mascot, page links, social icons -->
+  <div class="footer">
+    <div class="footer-links"><img src="images/mascot.png" alt="Mascot"> <a href="about.html" data-sk="O nás">About</a> <a href="contact.html" data-sk="Kontakt">Contact</a> <a href="faq.html" data-sk="Časté otázky">FAQ</a></div>
+    <div class="socials">
+      <a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+      <a href="https://tiktok.com"><img src="images/tiktok.png" alt="TikTok"></a>
+      <a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>

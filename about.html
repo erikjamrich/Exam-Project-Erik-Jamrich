@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ANIMATED WAVES: three sand-coloured layers behind everything (styled in css/style.css, section "waves") -->
+  <div class="waves">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+  </div>
+
+  <!-- EFFECTS: coffee splashes, beans, steam and bubbles. Filled in by js/background.js -->
+  <div class="effects" id="effects"></div>
+
+  <!-- HEADER: logo (links home) + language picker -->
+  <div class="header">
+    <a href="cafes.html"><img src="images/logo.png" alt="Trnava Cafés"></a>
+    <select id="language"><option value="en">EN</option><option value="sk">SK</option></select>
+  </div>
+
+  <main>
+
+    <section class="page">
+      <div><h1 data-sk="O nás">About</h1><p class="muted" data-sk="Sprievodca nezávislými kaviarňami v Trnave, meste známom ako Malý Rím.">A guide to independent cafés in Trnava, the city known as the Little Rome.</p></div>
+      <div class="box">
+        <h2 data-sk="Nájdite kaviareň, ktorá sa hodí na váš deň">Find a café that fits your day</h2>
+        <p class="muted" data-sk="Hľadáte pokojnú kávu alebo miesto na posedenie? Prezrite si profily kaviarní s fotkami, otváracími hodinami a tipmi, čo si objednať.">Looking for a quiet coffee or a place to catch up? Browse café profiles for photos, opening hours, and tips on what to order.</p><br>
+        <a class="btn" href="cafes.html" data-sk="Objaviť kaviarne">Explore cafés</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: mascot, page links, social icons -->
+  <div class="footer">
+    <div class="footer-links"><img src="images/mascot.png" alt="Mascot"> <a href="about.html" data-sk="O nás">About</a> <a href="contact.html" data-sk="Kontakt">Contact</a> <a href="faq.html" data-sk="Časté otázky">FAQ</a></div>
+    <div class="socials">
+      <a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+      <a href="https://tiktok.com"><img src="images/tiktok.png" alt="TikTok"></a>
+      <a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+  <script src="js/background.js"></script>
+</body>
+</html>
